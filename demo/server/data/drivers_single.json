@@ -1,0 +1,34 @@
+[
+  {
+    "driver_id": "D001",
+    "name": "张三",
+    "vehicle_no": "粤A12345",
+    "truck_length": "4.2米",
+    "cost_per_km": 1.5,
+    "current_lat": 22.54,
+    "current_lng": 114.06,
+    "preferences": [
+      {
+        "content": "我这人熬不住连轴转，每天至少连续停车熄火休息满8小时。",
+        "start_time": "2026-03-01 00:00:00",
+        "end_time": "2026-03-31 23:59:59",
+        "penalty_amount": 300,
+        "penalty_cap": 3000
+      },
+      {
+        "content": "不接货源品类为「化工塑料」或「煤炭矿产」的订单。",
+        "start_time": "2026-03-01 00:00:00",
+        "end_time": "2026-03-31 23:59:59",
+        "penalty_amount": 500,
+        "penalty_cap": 5000
+      },
+      {
+        "content": "我就在深圳干活，不出市。从 22.54,114.06 这一带出车；跑车或停车时，车辆位置须始终在深圳市范围内（北纬22.42至22.89，东经113.74至114.66）。",
+        "start_time": "2026-03-01 00:00:00",
+        "end_time": "2026-03-31 23:59:59",
+        "penalty_amount": 2000,
+        "penalty_cap": 2000
+      }
+    ]
+  }
+]

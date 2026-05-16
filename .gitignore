@@ -1,0 +1,17 @@
+# 配置文件（含 API key，切勿提交）
+demo/server/config/config.json
+
+# 运行时产物
+demo/results/
+demo/server/__pycache__/
+demo/agent/__pycache__/
+demo/simkit/__pycache__/
+demo/server/bench/__pycache__/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/

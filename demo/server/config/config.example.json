@@ -1,0 +1,13 @@
+{
+  "cargo_dataset_path": "data/cargo_dataset.jsonl",
+  "drivers_path": "data/drivers.json",
+  "reposition_speed_km_per_hour": 60.0,
+  "model_api_url": "https://api.deepseek.com/anthropic",
+  "model_api_key": "sk-26512dd6766e4c1bac6ef5446d5ec078",
+  "model_name": "deepseek-v4-pro",
+  "model_timeout_seconds": 60,
+  "results_dir": "results",
+  "log_dir": "results/logs",
+  "simulation_max_steps": 20000,
+  "simulation_duration_days": 1
+}
